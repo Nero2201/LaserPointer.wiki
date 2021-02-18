@@ -14,7 +14,8 @@
 
 ## Installation and Setup
 ### Installation
-Download the Zip-File and extract where you want it.
+Download the Zip File from the latest releases [here](https://github.com/Nero2201/LaserPointer/releases).</br>
+And Extract it where you want to install it. </br>
 </br>
 <sub>*Note: LaserPointer.exe has to be in the same directory as the data Folder</sub>
 </br>
